@@ -21,44 +21,80 @@
 
   <main class="container">
     <header class="page-header">
-      <span class="badge-pill"> Evidence &amp; Reflection</span>
+      <span class="badge-pill">SCST1133 • Evidence &amp; Reflection</span>
       <h1>Selected Work &amp; Critical Reflections</h1>
-      <p>Filter coursework artifacts by category. Each entry pairs concrete evidence with a reflection on lessons learned, key decisions, CLO alignment, and future improvements.</p>
+      <p>Filter coursework artifacts by category. Each entry includes a description, event poster, my work, and a 4-part reflection below.</p>
     </header>
 
     <!-- Category Filter Buttons -->
     <div class="filter-bar">
-      <button class="filter-btn active" data-filter="all">All Artifacts (5)</button>
-      <button class="filter-btn" data-filter="talk">Industry Talk 1</button>
-      <button class="filter-btn" data-filter="talk">Industry Talk 2</button>
-      <button class="filter-btn" data-filter="talk">Industry Talk 3</button>
+      <button class="filter-btn active" data-filter="all">All Artifacts (6)</button>
+      <button class="filter-btn" data-filter="talk-1">Industry Talk 1</button>
+      <button class="filter-btn" data-filter="talk-2">Industry Talk 2</button>
+      <button class="filter-btn" data-filter="talk-3">Industry Talk 3</button>
       <button class="filter-btn" data-filter="visit">Industry Visit</button>
       <button class="filter-btn" data-filter="video">Lifecycle Video</button>
+      <button class="filter-btn" data-filter="other">Other Evidence</button>
     </div>
 
     <div style="display: flex; flex-direction: column; gap: 26px;">
 
-        <!-- 1. Industry Talk 1-->
-        <article class="card artifact-item" data-category="talk">
-          <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
-            <span class="tag">Industry Talk • Creative Thinking</span>
-            <a href="#" class="btn-outline" style="padding: 6px 14px; font-size: 0.84rem;">Read Talk Report / Slides ↗</a>
+      <!-- 1. Industry Talk 1 -->
+      <article class="card artifact-item" data-category="talk-1">
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+          <span class="tag">Industry Talk 1 • Creative Thinking</span>
+          <a href="#" target="_blank" rel="noopener" class="btn-outline" style="padding: 6px 14px; font-size: 0.84rem;">
+            Open My Work / Slides ↗
+          </a>
+        </div>
+
+        <h2 style="margin: 10px 0 8px;">Industry Talk 1: [Insert Talk Title Here]</h2>
+
+        <!-- Description -->
+        <p style="color: var(--text-muted);">
+          <strong>Description:</strong> Write a clear summary of Industry Talk 1 here—who the speaker or organization was, what topic was covered, and how creative thinking applies to solving data and technology problems.
+        </p>
+
+        <!-- Poster + My Work -->
+        <div class="evidence-grid">
+          <div class="evidence-box">
+            <span class="evidence-label">Event Poster</span>
+            <img src="images/talk1-poster.jpg" alt="Poster for Industry Talk 1" />
+            <p style="font-size: 0.82rem; color: var(--text-muted); margin-top: 8px;">
+              Official poster for Industry Talk 1.
+            </p>
           </div>
-          <h2 style="margin: 10px 0 8px;">Enterprise Data Pipelines &amp; Career Insights</h2>
-          <p style="color: var(--text-muted);">Synthesized key takeaways from guest practitioners on production ETL orchestration, data quality SLAs, and cross-functional engineering teams.</p>
-          <div class="reflection-grid">
-            <div class="ref-box">
-              <h4>1. What I Learned</h4>
-              <p>In real production systems, monitoring data freshness and schema drift consumes more effort than writing initial transformation scripts.</p>
+
+          <div class="evidence-box">
+            <span class="evidence-label" style="background: var(--lavender-soft); color: var(--lavender-text);">My Work</span>
+            <img src="images/talk1-my-work.jpg" alt="My work and notes for Industry Talk 1" style="margin-bottom: 10px;" />
+            <div class="work-preview-card">
+              <p style="color: var(--text-dark); font-weight: 600; margin-bottom: 4px;">Submitted Work Summary</p>
+              <p style="margin-bottom: 10px;">
+                Add a brief note on what you created (e.g., reflection notes, slide deck, or summary report).
+              </p>
+              <a href="YOUR-WORK-LINK-1" target="_blank" rel="noopener" class="btn-primary" style="padding: 7px 16px; font-size: 0.84rem;">
+                View Full Work ↗
+              </a>
             </div>
-            <div class="ref-box">
-              <h4>2. Challenge / Decision</h4>
-              <p>Translating unfamiliar cloud jargon into clear architectural notes required mapping every mentioned tool back to our lifecycle diagram.</p>
-            </div>
-            <div class="ref-box">
-              <h4>3. Connection to Course / CLO</h4>
-              <p>Bridges <strong>Industry Perspectives</strong> and <strong>Data Governance</strong> by showing how teams enforce accountability across shared data warehouses.</p>
-            </div>    
+          </div>
+        </div>
+
+        <!-- 4-Part Reflection Below -->
+        <h3 style="margin-top: 16px; font-size: 1.15rem;">My Reflection</h3>
+        <div class="reflection-grid">
+          <div class="ref-box">
+            <h4>1. What I Learned</h4>
+            <p>In real production systems, monitoring data freshness and schema drift consumes more effort than writing initial transformation scripts.</p>
+          </div>
+          <div class="ref-box">
+            <h4>2. Challenge / Decision</h4>
+            <p>Translating unfamiliar cloud jargon into clear architectural notes required mapping every mentioned tool back to our lifecycle diagram.</p>
+          </div>
+          <div class="ref-box">
+            <h4>3. Connection to Course / CLO</h4>
+            <p>Bridges <strong>Industry Perspectives</strong> and <strong>Data Governance</strong> by showing how teams enforce accountability across shared data warehouses.</p>
+          </div>
           <div class="ref-box">
             <h4>4. What I Would Improve</h4>
             <p>Prepare targeted technical questions beforehand about how junior data engineers test pipelines before deployment.</p>
@@ -66,70 +102,175 @@
         </div>
       </article>
 
-      <!-- 1. Industry Talk 2-->
-        <article class="card artifact-item" data-category="talk">
-          <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
-            <span class="tag">Industry Talk • Case Study: ORTECH</span>
-            <a href="#" class="btn-outline" style="padding: 6px 14px; font-size: 0.84rem;">Read Talk Report / Slides ↗</a>
+      <!-- 2. Industry Talk 2 -->
+      <article class="card artifact-item" data-category="talk-2">
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+          <span class="tag">Industry Talk 2 • Case Study: ORTECH</span>
+          <a href="#" target="_blank" rel="noopener" class="btn-outline" style="padding: 6px 14px; font-size: 0.84rem;">
+            Open My Work / Slides ↗
+          </a>
+        </div>
+
+        <h2 style="margin: 10px 0 8px;">Industry Talk 2: [Insert ORTECH Talk Title Here]</h2>
+
+        <!-- Description -->
+        <p style="color: var(--text-muted);">
+          <strong>Description:</strong> Summarize the ORTECH industry talk here—the core problem discussed, how data/technology solutions were applied in practice, and key takeaways from the session.
+        </p>
+
+        <!-- Poster + My Work -->
+        <div class="evidence-grid">
+          <div class="evidence-box">
+            <span class="evidence-label">Event Poster</span>
+            <img src="images/talk2-poster.jpg" alt="Poster for Industry Talk 2 (ORTECH)" />
+            <p style="font-size: 0.82rem; color: var(--text-muted); margin-top: 8px;">
+              Official poster for Industry Talk 2.
+            </p>
           </div>
-          <h2 style="margin: 10px 0 8px;">Enterprise Data Pipelines &amp; Career Insights</h2>
-          <p style="color: var(--text-muted);">Synthesized key takeaways from guest practitioners on production ETL orchestration, data quality SLAs, and cross-functional engineering teams.</p>
-          <div class="reflection-grid">
-            <div class="ref-box">
-              <h4>1. What I Learned</h4>
-              <p>In real production systems, monitoring data freshness and schema drift consumes more effort than writing initial transformation scripts.</p>
+
+          <div class="evidence-box">
+            <span class="evidence-label" style="background: var(--lavender-soft); color: var(--lavender-text);">My Work</span>
+            <img src="images/talk2-my-work.jpg" alt="My work and notes for Industry Talk 2" style="margin-bottom: 10px;" />
+            <div class="work-preview-card">
+              <p style="color: var(--text-dark); font-weight: 600; margin-bottom: 4px;">Submitted Work Summary</p>
+              <p style="margin-bottom: 10px;">
+                Add your case study notes, analysis, or presentation link for Industry Talk 2.
+              </p>
+              <a href="YOUR-WORK-LINK-2" target="_blank" rel="noopener" class="btn-primary" style="padding: 7px 16px; font-size: 0.84rem;">
+                View Full Work ↗
+              </a>
             </div>
-            <div class="ref-box">
-              <h4>2. Challenge / Decision</h4>
-              <p>Translating unfamiliar cloud jargon into clear architectural notes required mapping every mentioned tool back to our lifecycle diagram.</p>
-            </div>
-            <div class="ref-box">
-              <h4>3. Connection to Course / CLO</h4>
-              <p>Bridges <strong>Industry Perspectives</strong> and <strong>Data Governance</strong> by showing how teams enforce accountability across shared data warehouses.</p>
-            </div>    
+          </div>
+        </div>
+
+        <!-- 4-Part Reflection Below -->
+        <h3 style="margin-top: 16px; font-size: 1.15rem;">My Reflection</h3>
+        <div class="reflection-grid">
+          <div class="ref-box">
+            <h4>1. What I Learned</h4>
+            <p>Connecting technical implementation with business context makes data solutions far more practical and measurable.</p>
+          </div>
+          <div class="ref-box">
+            <h4>2. Challenge / Decision</h4>
+            <p>Selecting the most impactful takeaways from the case study rather than copying every slide point verbatim.</p>
+          </div>
+          <div class="ref-box">
+            <h4>3. Connection to Course / CLO</h4>
+            <p>Connects <strong>Industry Perspectives</strong> with <strong>Data Landscape &amp; Lifecycle</strong> practices in real organizations.</p>
+          </div>
           <div class="ref-box">
             <h4>4. What I Would Improve</h4>
-            <p>Prepare targeted technical questions beforehand about how junior data engineers test pipelines before deployment.</p>
+            <p>Dig deeper into how edge cases and data quality bottlenecks are handled during real client deployments.</p>
           </div>
         </div>
       </article>
 
-      <!-- 1. Industry Talk 3-->
-        <article class="card artifact-item" data-category="talk">
-          <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
-            <span class="tag">Industry Talk • </span>
-            <a href="#" class="btn-outline" style="padding: 6px 14px; font-size: 0.84rem;">Read Talk Report / Slides ↗</a>
+      <!-- 3. Industry Talk 3 -->
+      <article class="card artifact-item" data-category="talk-3">
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+          <span class="tag">Industry Talk 3 • [Topic Tag]</span>
+          <a href="#" target="_blank" rel="noopener" class="btn-outline" style="padding: 6px 14px; font-size: 0.84rem;">
+            Open My Work / Slides ↗
+          </a>
+        </div>
+
+        <h2 style="margin: 10px 0 8px;">Industry Talk 3: [Insert Talk Title Here]</h2>
+
+        <!-- Description -->
+        <p style="color: var(--text-muted);">
+          <strong>Description:</strong> Write a clear summary of Industry Talk 3 here—the speaker, main themes, and how the session contributed to your understanding of data engineering.
+        </p>
+
+        <!-- Poster + My Work -->
+        <div class="evidence-grid">
+          <div class="evidence-box">
+            <span class="evidence-label">Event Poster</span>
+            <img src="images/talk3-poster.jpg" alt="Poster for Industry Talk 3" />
+            <p style="font-size: 0.82rem; color: var(--text-muted); margin-top: 8px;">
+              Official poster for Industry Talk 3.
+            </p>
           </div>
-          <h2 style="margin: 10px 0 8px;">Enterprise Data Pipelines &amp; Career Insights</h2>
-          <p style="color: var(--text-muted);">Synthesized key takeaways from guest practitioners on production ETL orchestration, data quality SLAs, and cross-functional engineering teams.</p>
-          <div class="reflection-grid">
-            <div class="ref-box">
-              <h4>1. What I Learned</h4>
-              <p>In real production systems, monitoring data freshness and schema drift consumes more effort than writing initial transformation scripts.</p>
+
+          <div class="evidence-box">
+            <span class="evidence-label" style="background: var(--lavender-soft); color: var(--lavender-text);">My Work</span>
+            <img src="images/talk3-my-work.jpg" alt="My work and notes for Industry Talk 3" style="margin-bottom: 10px;" />
+            <div class="work-preview-card">
+              <p style="color: var(--text-dark); font-weight: 600; margin-bottom: 4px;">Submitted Work Summary</p>
+              <p style="margin-bottom: 10px;">
+                Add your summary, slides, or activity evidence for Industry Talk 3.
+              </p>
+              <a href="YOUR-WORK-LINK-3" target="_blank" rel="noopener" class="btn-primary" style="padding: 7px 16px; font-size: 0.84rem;">
+                View Full Work ↗
+              </a>
             </div>
-            <div class="ref-box">
-              <h4>2. Challenge / Decision</h4>
-              <p>Translating unfamiliar cloud jargon into clear architectural notes required mapping every mentioned tool back to our lifecycle diagram.</p>
-            </div>
-            <div class="ref-box">
-              <h4>3. Connection to Course / CLO</h4>
-              <p>Bridges <strong>Industry Perspectives</strong> and <strong>Data Governance</strong> by showing how teams enforce accountability across shared data warehouses.</p>
-            </div>    
+          </div>
+        </div>
+
+        <!-- 4-Part Reflection Below -->
+        <h3 style="margin-top: 16px; font-size: 1.15rem;">My Reflection</h3>
+        <div class="reflection-grid">
+          <div class="ref-box">
+            <h4>1. What I Learned</h4>
+            <p>Continuous learning, adaptability, and clean documentation are essential skills as data tools evolve.</p>
+          </div>
+          <div class="ref-box">
+            <h4>2. Challenge / Decision</h4>
+            <p>Organizing notes clearly so the technical ideas remained easy to review alongside course concepts.</p>
+          </div>
+          <div class="ref-box">
+            <h4>3. Connection to Course / CLO</h4>
+            <p>Reinforces <strong>Industry Perspectives</strong>, <strong>Governance</strong>, and <strong>Emerging Areas</strong> in data engineering.</p>
+          </div>
           <div class="ref-box">
             <h4>4. What I Would Improve</h4>
-            <p>Prepare targeted technical questions beforehand about how junior data engineers test pipelines before deployment.</p>
+            <p>Connect the talk's insights directly to a mini hands-on experiment or workflow diagram in my notes.</p>
           </div>
         </div>
       </article>
 
-      <!-- 3. Industry Visit -->
+      <!-- 4. Industry Visit -->
       <article class="card artifact-item" data-category="visit">
         <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
-          <span class="tag sage">Industry Visit •</span>
-          <a href="#" class="btn-outline" style="padding: 6px 14px; font-size: 0.84rem;">View Visit Reflection Poster ↗</a>
+          <span class="tag sage">Industry Visit • Field Observation</span>
+          <a href="#" target="_blank" rel="noopener" class="btn-outline" style="padding: 6px 14px; font-size: 0.84rem;">
+            View Visit Reflection Poster ↗
+          </a>
         </div>
+
         <h2 style="margin: 10px 0 8px;">Observing Real-World IT &amp; Data Operations</h2>
-        <p style="color: var(--text-muted);">Documented infrastructure workflows, security compliance practices, and collaborative agile workspaces observed during our Faculty of Computing industry visit.</p>
+
+        <!-- Description -->
+        <p style="color: var(--text-muted);">
+          <strong>Description:</strong> Documented infrastructure workflows, security compliance practices, and collaborative workspaces observed during our Faculty of Computing industry visit.
+        </p>
+
+        <!-- Poster / Visual + My Work -->
+        <div class="evidence-grid">
+          <div class="evidence-box">
+            <span class="evidence-label" style="background: var(--sage-soft); color: var(--sage-text);">Visit Poster / Visual</span>
+            <img src="images/visit-poster.jpg" alt="Industry visit poster or photo" />
+            <p style="font-size: 0.82rem; color: var(--text-muted); margin-top: 8px;">
+              Poster or visual highlight from the industry visit.
+            </p>
+          </div>
+
+          <div class="evidence-box">
+            <span class="evidence-label" style="background: var(--lavender-soft); color: var(--lavender-text);">My Work</span>
+            <img src="images/visit-my-work.jpg" alt="My industry visit report or poster" style="margin-bottom: 10px;" />
+            <div class="work-preview-card">
+              <p style="color: var(--text-dark); font-weight: 600; margin-bottom: 4px;">Submitted Work Summary</p>
+              <p style="margin-bottom: 10px;">
+                Link or summarize your industry visit poster, report, or team observations.
+              </p>
+              <a href="YOUR-VISIT-LINK" target="_blank" rel="noopener" class="btn-primary" style="padding: 7px 16px; font-size: 0.84rem;">
+                View Full Work ↗
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4-Part Reflection Below -->
+        <h3 style="margin-top: 16px; font-size: 1.15rem;">My Reflection</h3>
         <div class="reflection-grid">
           <div class="ref-box">
             <h4>1. What I Learned</h4>
@@ -141,39 +282,137 @@
           </div>
           <div class="ref-box">
             <h4>3. Connection to Course / CLO</h4>
-            <p>Reinforces <strong>Ethics, Privacy &amp; Governance</strong> in enterprise environments handling sensitive customer transactions.</p>
+            <p>Reinforces <strong>Ethics, Privacy &amp; Governance</strong> in enterprise environments handling sensitive records.</p>
           </div>
           <div class="ref-box">
             <h4>4. What I Would Improve</h4>
-            <p>Include a comparative diagram contrasting academic dataset workflows with the enterprise CI/CD and staging environments observed.</p>
+            <p>Include a comparative diagram contrasting academic dataset workflows with the enterprise environments observed.</p>
           </div>
         </div>
       </article>
 
-      <!-- 4. Data Engineering Lifecycle Video -->
+      <!-- 5. Data Engineering Lifecycle Video -->
       <article class="card artifact-item" data-category="video">
         <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
-          <span class="tag rose">Lifecycle Video • </span>
-          <a href="#" class="btn-outline" style="padding: 6px 14px; font-size: 0.84rem;">Watch Lifecycle Video ↗</a>
+          <span class="tag rose">Lifecycle Video • End-to-End Pipeline</span>
+          <a href="#" target="_blank" rel="noopener" class="btn-outline" style="padding: 6px 14px; font-size: 0.84rem;">
+            Watch Lifecycle Video ↗
+          </a>
         </div>
+
         <h2 style="margin: 10px 0 8px;">Explainer Video: End-to-End Data Engineering Lifecycle</h2>
-        <p style="color: var(--text-muted);">Produced an animated/narrated walkthrough illustrating how raw operational events travel through ingestion, storage, transformation, and BI serving.</p>
+
+        <!-- Description -->
+        <p style="color: var(--text-muted);">
+          <strong>Description:</strong> Produced a walkthrough illustrating how raw operational data travels through generation, ingestion, storage, transformation, and serving, along with governance and security.
+        </p>
+
+        <!-- Poster / Thumbnail + My Work -->
+        <div class="evidence-grid">
+          <div class="evidence-box">
+            <span class="evidence-label">Video Poster / Thumbnail</span>
+            <img src="images/video-poster.jpg" alt="Lifecycle video poster or thumbnail" />
+            <p style="font-size: 0.82rem; color: var(--text-muted); margin-top: 8px;">
+              Cover / storyboard poster for the lifecycle video.
+            </p>
+          </div>
+
+          <div class="evidence-box">
+            <span class="evidence-label" style="background: var(--lavender-soft); color: var(--lavender-text);">My Work</span>
+            <img src="images/video-my-work.jpg" alt="Lifecycle video script or diagram" style="margin-bottom: 10px;" />
+            <div class="work-preview-card">
+              <p style="color: var(--text-dark); font-weight: 600; margin-bottom: 4px;">Video &amp; Script / Slides</p>
+              <p style="margin-bottom: 10px;">
+                Add your video link, storyboard, or lifecycle diagram here.
+              </p>
+              <a href="YOUR-VIDEO-LINK" target="_blank" rel="noopener" class="btn-primary" style="padding: 7px 16px; font-size: 0.84rem;">
+                Watch Video ↗
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4-Part Reflection Below -->
+        <h3 style="margin-top: 16px; font-size: 1.15rem;">My Reflection</h3>
         <div class="reflection-grid">
           <div class="ref-box">
             <h4>1. What I Learned</h4>
-            <p>Explaining technical stages visually forced me to clarify the exact boundary between raw data lakes and transformed analytical marts.</p>
+            <p>Explaining technical stages visually forced me to clarify the exact boundary between raw data storage and transformed analytical outputs.</p>
           </div>
           <div class="ref-box">
             <h4>2. Challenge / Decision</h4>
-            <p>Keeping the video concise without skipping undercurrents like security and DataOps—solved by using a recurring visual sidebar across scenes.</p>
+            <p>Keeping the video concise without skipping undercurrents like security and DataOps—solved by using clear stage transitions.</p>
           </div>
           <div class="ref-box">
             <h4>3. Connection to Course / CLO</h4>
-            <p>Directly demonstrates mastery of the <strong>Data Engineering Lifecycle</strong> theme and clear technical communication.</p>
+            <p>Directly demonstrates mastery of the <strong>Data Engineering Lifecycle</strong> theme and structured technical communication.</p>
           </div>
           <div class="ref-box">
             <h4>4. What I Would Improve</h4>
-            <p>Walk through a concrete e-commerce transaction example from JSON event to SQL aggregate table to ground the theory further.</p>
+            <p>Walk through a concrete sample dataset from raw input to clean query output to ground the explanation even further.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- 6. Other Selected Evidence -->
+      <article class="card artifact-item" data-category="other">
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+          <span class="tag">Other Selected Evidence • Data &amp; Analytics</span>
+          <a href="#" target="_blank" rel="noopener" class="btn-outline" style="padding: 6px 14px; font-size: 0.84rem;">
+            View Notebook / Dashboard ↗
+          </a>
+        </div>
+
+        <h2 style="margin: 10px 0 8px;">Data Exploration &amp; Visual Reporting</h2>
+
+        <!-- Description -->
+        <p style="color: var(--text-muted);">
+          <strong>Description:</strong> Cleaned and analyzed datasets using Python in Google Colab and presented structured insights through visual charts and dashboards.
+        </p>
+
+        <!-- Visual + My Work -->
+        <div class="evidence-grid">
+          <div class="evidence-box">
+            <span class="evidence-label">Project Preview</span>
+            <img src="images/other-poster.jpg" alt="Preview of data analysis or dashboard" />
+            <p style="font-size: 0.82rem; color: var(--text-muted); margin-top: 8px;">
+              Dashboard or notebook preview screenshot.
+            </p>
+          </div>
+
+          <div class="evidence-box">
+            <span class="evidence-label" style="background: var(--lavender-soft); color: var(--lavender-text);">My Work</span>
+            <img src="images/other-my-work.jpg" alt="Additional evidence of my work" style="margin-bottom: 10px;" />
+            <div class="work-preview-card">
+              <p style="color: var(--text-dark); font-weight: 600; margin-bottom: 4px;">Repository / Report Link</p>
+              <p style="margin-bottom: 10px;">
+                Link your Google Colab notebook, GitHub repository, or Looker Studio dashboard here.
+              </p>
+              <a href="YOUR-OTHER-WORK-LINK" target="_blank" rel="noopener" class="btn-primary" style="padding: 7px 16px; font-size: 0.84rem;">
+                View Full Work ↗
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4-Part Reflection Below -->
+        <h3 style="margin-top: 16px; font-size: 1.15rem;">My Reflection</h3>
+        <div class="reflection-grid">
+          <div class="ref-box">
+            <h4>1. What I Learned</h4>
+            <p>Standardizing data types and handling missing or noisy entries early prevents misleading patterns in downstream charts.</p>
+          </div>
+          <div class="ref-box">
+            <h4>2. Challenge / Decision</h4>
+            <p>Grouping sparse categories so charts stayed readable while preserving the main business trends.</p>
+          </div>
+          <div class="ref-box">
+            <h4>3. Connection to Course / CLO</h4>
+            <p>Applies <strong>Data Acquisition, Transformation &amp; Serving</strong> using practical analytics tools.</p>
+          </div>
+          <div class="ref-box">
+            <h4>4. What I Would Improve</h4>
+            <p>Add automated data quality checks so missing values or unexpected formats are flagged before analysis.</p>
           </div>
         </div>
       </article>
@@ -182,7 +421,7 @@
   </main>
 
   <footer>
-    SCST1133 Data Engineering Ecosystem • UTM Faculty of Computing
+    Ng Yi Xuan • SCST1133 Data Engineering Ecosystem • Faculty of Computing, UTM
   </footer>
 
   <script src="script.js"></script>
