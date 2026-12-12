@@ -356,49 +356,47 @@
         <!-- Visual + My Work (PDF Report & YouTube Video) -->
         <div class="evidence-grid">
 
-          <div class="evidence-box">
-            <span class="evidence-label" style="background: var(--lavender-soft); color: var(--lavender-text);">My Work • Report &amp; Video</span>
-
-            <!-- 1. Embedded PDF Report -->
-            <p style="font-size: 0.84rem; font-weight: 600; color: var(--text-dark); margin-bottom: 6px;">
-              Project Report (PDF)
+          <!-- PDF Report Above -->
+        <div class="evidence-box" style="grid-column: 1 / -1; margin-bottom: 18px;">
+          <span class="evidence-label" style="background: var(--lavender-soft); color: var(--lavender-text);">My Work • Report (PDF)</span>
+          <embed
+            src="design_thinking_report.pdf"
+            type="application/pdf"
+            width="100%"
+            height="360px"
+            style="border-radius: 12px; border: 1px solid #F3DCE6; margin-bottom: 12px;"
+          />
+          <div class="work-preview-card">
+            <p style="color: var(--text-dark); font-weight: 600; margin-bottom: 4px;">Design Thinking Report</p>
+            <p style="margin-bottom: 10px;">
+              Add a short summary of your Design Thinking report here.
             </p>
-            <embed
-              src="design_thinking_report.pdf"
-              type="application/pdf"
-              width="100%"
-              height="240px"
-              style="border-radius: 12px; border: 1px solid #F3DCE6; margin-bottom: 14px;"
-            />
+            <a href="design_thinking_report.pdf" target="_blank" rel="noopener" class="btn-primary" style="padding: 7px 14px; font-size: 0.82rem;">
+              Open PDF Report ↗
+            </a>
+          </div>
+        </div>
 
-            <!-- 2. Embedded YouTube Video -->
-            <p style="font-size: 0.84rem; font-weight: 600; color: var(--text-dark); margin-bottom: 6px;">
-              Project Walkthrough Video (YouTube)
+        <!-- Video Below -->
+        <div class="evidence-box" style="grid-column: 1 / -1;">
+          <span class="evidence-label" style="background: var(--rose-soft); color: var(--rose-primary);">My Work • Walkthrough Video</span>
+          <div style="position: relative; width: 100%; padding-bottom: 56.25%; height: 0; border-radius: 12px; overflow: hidden; border: 1px solid #F3DCE6; margin-bottom: 12px; background: #FFFFFF;">
+            <iframe
+              src="https://www.youtube.com/embed/YOUR_DESIGN_THINKING_VIDEO_ID"
+              title="Design Thinking Project Video"
+              style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+            ></iframe>
+          </div>
+          <div class="work-preview-card">
+            <p style="color: var(--text-dark); font-weight: 600; margin-bottom: 4px;">Submitted Work Summary</p>
+            <p style="margin-bottom: 10px;">
+              Includes our Design Thinking video presentation alongside the report above.
             </p>
-            <div style="position: relative; width: 100%; padding-bottom: 56.25%; height: 0; border-radius: 12px; overflow: hidden; border: 1px solid #F3DCE6; margin-bottom: 12px; background: #FFFFFF;">
-              <iframe
-                src="https://www.youtube.com/embed/YOUR_DESIGN_THINKING_VIDEO_ID"
-                title="Design Thinking Project Video"
-                style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                allowfullscreen
-              ></iframe>
-            </div>
-
-            <div class="work-preview-card">
-              <p style="color: var(--text-dark); font-weight: 600; margin-bottom: 4px;">Submitted Work Summary</p>
-              <p style="margin-bottom: 10px;">
-                Includes our Design Thinking report covering the problem framing, ideation, and prototyping process alongside our video presentation.
-              </p>
-              <div style="display: flex; flex-wrap: wrap; gap: 8px;">
-                <a href="design_thinking_report.pdf" target="_blank" rel="noopener" class="btn-primary" style="padding: 7px 14px; font-size: 0.82rem;">
-                  Open PDF Report ↗
-                </a>
-                <a href="https://www.youtube.com/watch?v=YOUR_DESIGN_THINKING_VIDEO_ID" target="_blank" rel="noopener" class="btn-outline" style="padding: 7px 14px; font-size: 0.82rem;">
-                  Watch on YouTube ↗
-                </a>
-              </div>
-            </div>
+            <a href="https://www.youtube.com/watch?v=YOUR_DESIGN_THINKING_VIDEO_ID" target="_blank" rel="noopener" class="btn-outline" style="padding: 7px 14px; font-size: 0.82rem;">
+              Watch on YouTube ↗
+            </a>
           </div>
         </div>
       </article>
